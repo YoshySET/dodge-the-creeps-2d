@@ -4,11 +4,13 @@ Godot 4.6で作成された2Dアクションゲームです。
 
 ## ゲーム画面
 
-![ゲーム画面1](screenshots/01.png)
-
-![ゲーム画面2](screenshots/02.png)
-
-![ゲーム画面3](screenshots/03.png)
+<table>
+  <tr>
+    <td><img src="screenshots/01.png" width="300"></td>
+    <td><img src="screenshots/02.png" width="300"></td>
+    <td><img src="screenshots/03.png" width="300"></td>
+  </tr>
+</table>
 
 ## 操作方法
 
